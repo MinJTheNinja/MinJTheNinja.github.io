@@ -10,7 +10,7 @@ GitHub에서 파일 열기 → 오른쪽 위 연필(✏️) 아이콘 → 수정
 |---|---|
 | 홈 자기소개, 사진 | `pages/home.md` |
 | 연구 목록 | `pages/research.md` |
-| Notes 첫 화면, Toolkit | `pages/notes.md` |
+| Notes 첫 화면 | `pages/notes.md` |
 | 과목별 노트 | `pages/notes-micro.md`, `pages/notes-macro.md`, `pages/notes-econometrics.md` |
 | Notes 하위 메뉴 | `_data/notes.yml` |
 | AI exposure 글 | `pages/ai-exposure.md` |
