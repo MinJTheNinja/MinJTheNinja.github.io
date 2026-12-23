@@ -2,7 +2,7 @@
 layout: home
 title: Home
 permalink: /
-photo:    # 사진을 넣으려면 assets 폴더에 photo.jpg 를 올리고, 여기에 /assets/photo.jpg 라고 적기
+photo: /assets/photo.jpg    # 사진을 넣으려면 assets 폴더에 photo.jpg 를 올리고, 여기에 /assets/photo.jpg 라고 적기
 ---
 
 I am Minjong Sung. I am a highschool student in Korea and my main area of interest is labor and computational economics. This site collects my research questions and analyses.

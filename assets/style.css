@@ -53,11 +53,9 @@ blockquote p { margin: 12px 0; }
 table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
 th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); }
 
-/* 홈: 사진 + 소개 */
-.home { min-height: 70vh; }
-.home:not(.has-photo) { max-width: 760px; }
-.home.has-photo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 36px; align-items: start; }
-.portrait { width: 100%; max-width: 340px; height: auto; display: block; }
+/* 홈: 사진(위) + 소개(아래). 사진 크기는 width 값으로 조절 */
+.home { max-width: 760px; min-height: 70vh; }
+.portrait { width: 200px; max-width: 100%; height: auto; display: block; margin-bottom: 28px; }
 
 /* 개념 검색창 */
 .search { width: 100%; padding: 10px 12px; margin-bottom: 8px; border: 1px solid var(--line); font: inherit; }
@@ -70,7 +68,6 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
   .bar nav { margin: 0 -10px 8px; }
   .bar nav a { padding: 5px 10px; font-size: 14px; }
   .page, .home { padding: 32px 20px 16px; }
-  .home.has-photo { grid-template-columns: 1fr; gap: 24px; }
   table { display: block; overflow-x: auto; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
