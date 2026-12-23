@@ -1,0 +1,14 @@
+# 상단 메뉴. 순서를 바꾸거나, 두 줄(name, url)을 복사해서 메뉴를 추가하면 됨.
+- name: Home
+  url: /
+- name: Research
+  url: /research/
+- name: Notes
+  url: /notes/
+- name: Notebook
+  url: /notebook.html
+- name: Journal
+  url: /journal.html
+# CV를 올리려면: assets/cv.pdf 를 넣고 아래 두 줄의 # 을 지우기
+# - name: CV
+#   url: /assets/cv.pdf

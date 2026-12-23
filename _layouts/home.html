@@ -1,0 +1,7 @@
+---
+layout: default
+---
+<div class="home{% if page.photo %} has-photo{% endif %}">
+  {% if page.photo %}<img class="portrait" src="{{ page.photo }}" alt="{{ site.title }}">{% endif %}
+  <div>{{ content }}</div>
+</div>

@@ -2,22 +2,58 @@
 
 Public portfolio: https://minjtheninja.github.io/
 
-## Site structure
+## 직접 수정하는 법
 
-- `index.html`: research index, concise findings and interpretation limits, about.
-- `cps-duration.html`: full CPS analysis, estimates, robustness, interactive tables and downloads.
-- `ai-exposure.html`: summary of the original [AI exposure study](https://minjtheninja.github.io/ai_immigrant_labor/).
-- `notebook.html`: two method notes, six concepts, two explicitly untested research questions.
-- `journal.html`: dated clarifications, retrospective notes and site updates.
-- `portfolio.css` / `portfolio.js`: shared responsive styles, theme preference and concept search.
+GitHub에서 파일 열기 → 오른쪽 위 연필(✏️) 아이콘 → 수정 → **Commit changes**. 1~2분 뒤 사이트에 반영됨.
 
-Existing study URLs and analysis outputs are retained. Notebook entries link to the exact supporting sections. Retrospective explanations are labelled with their compilation date; analysis dates remain distinct. No respondent-level data are published.
+| 바꾸고 싶은 것 | 파일 |
+|---|---|
+| 홈 자기소개, 사진 | `pages/home.md` |
+| 연구 목록 | `pages/research.md` |
+| 공부 노트, Toolkit | `pages/notes.md` |
+| Notebook / Journal | `pages/notebook.md`, `pages/journal.md` |
+| AI exposure 글 | `pages/ai-exposure.md` |
+| 상단 메뉴 | `_data/nav.yml` |
+| 이름, 사이트 설명 | `_config.yml` |
+| 색, 글꼴, 폭 | `assets/style.css` 맨 위 `:root` |
 
-## Update the portfolio
+`_layouts/`, `assets/site.js`는 틀이라서 보통 건드릴 필요 없음.
 
-Edit the static HTML pages. Use the same notebook format: definition or question, interpretation, limits, and a source link. Add only populated navigation destinations. Give proposed extensions an explicit untested status. Add journal entries when evidence or framing changes; include the old statement, clarified statement and supporting source where applicable.
+### 글쓰기 문법 (Markdown)
 
-The site is served by GitHub Pages from the existing repository. No frontend build or external dependencies are required. HTML content and evidence links work without JavaScript; theme controls and concept search enhance the pages when JavaScript is enabled.
+```markdown
+## 큰 제목
+### 작은 제목
+**굵게**   *기울임*
+[링크 글자](https://example.com)
+- 목록
+> 강조 상자
+---          ← 점선 구분선 (위아래에 빈 줄 필요)
+```
+
+### 사진 넣기
+
+1. `assets` 폴더 → **Add file → Upload files** 로 `photo.jpg` 올리기
+2. `pages/home.md` 의 `photo:` 줄을 `photo: /assets/photo.jpg` 로 바꾸기
+
+### 새 페이지 만들기
+
+`pages/teaching.md` 파일을 만들고 맨 위에 아래를 붙인 뒤 내용을 쓰고, `_data/nav.yml`에 메뉴를 추가.
+
+```
+---
+layout: page
+title: Teaching
+permalink: /teaching/
+---
+```
+
+### 주의
+
+- 파일 맨 위 `---` 사이의 설정 줄은 지우지 않기.
+- `{#note-denominators}` 같은 표시는 다른 페이지 링크가 가리키는 이름표라서 그대로 두기.
+- `cps-duration.html`은 `render_chapter.py`가 만드는 파일. 글을 바꾸려면 `chapter.template.html`도 같이 바꿔야 함.
+- 저장했는데 반영이 안 되면 저장소의 **Actions** 탭에서 빌드 오류 확인.
 
 ## Reproduce the CPS analysis
 
@@ -32,7 +68,7 @@ python analyze.py
 python render_chapter.py
 ```
 
-The maintained generator writes `cps-duration.html`, leaving the homepage intact. Keep `portfolio.css` and `portfolio.js` beside the chapter. The downloadable `reproduction.zip` remains the archived 8 October 2026 analysis snapshot; maintained source files are in this repository.
+The maintained generator writes `cps-duration.html`, leaving the homepage intact. The downloadable `reproduction.zip` remains the archived 8 October 2026 analysis snapshot; maintained source files are in this repository.
 
 The primary outcome is entry into an unambiguously below-BA occupation among linked baseline jobseekers. The conditional below-BA share among resolved reemployment events has a different denominator. Baseline weights are cross-sectional; person-cluster inference does not reproduce the complete CPS survey design. The 2025 education classification is applied throughout the historical period. No causal duration or occupational-concession effect is identified.
 

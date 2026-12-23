@@ -67,7 +67,7 @@ def main():
     versions={'python':platform.python_version(),'pandas':pd.__version__,'numpy':np.__version__,'scipy':scipy.__version__,'statsmodels':statsmodels.__version__,'matplotlib':matplotlib.__version__}
     (ROOT/'versions.json').write_text(json.dumps(versions,indent=2))
     with zipfile.ZipFile(ROOT/'reproduction.zip','w',zipfile.ZIP_DEFLATED) as z:
-        for f in ['README.md','requirements.txt','build_panel.py','bls_thresholds.py','analyze.py','render_chapter.py','chapter.template.html','style.css','portfolio.css','portfolio.js','explorer.js',
+        for f in ['README.md','requirements.txt','build_panel.py','bls_thresholds.py','analyze.py','render_chapter.py','chapter.template.html','assets/style.css','assets/chapter.css','assets/site.js','_layouts/default.html','explorer.js',
                   'occupation_crosswalk.csv','duration_rates.csv','duration_rates_unweighted.csv','linkage_diagnostics.csv','results.json','input_manifest.json','versions.json','transition-rates.svg','competing-outcomes.svg']:
             z.write(ROOT/f,f)
     print('Chapter and reproduction package generated.',flush=True)

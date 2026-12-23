@@ -1,0 +1,77 @@
+/* ── 색·글꼴·폭: 여기 값만 바꾸면 사이트 전체에 적용됨 ── */
+:root {
+  --bar: #000;          /* 상단 바 색 */
+  --bg: #fff;           /* 배경 */
+  --ink: #212121;       /* 본문 글자 */
+  --muted: #666;        /* 보조 글자 */
+  --line: #d6d6d6;      /* 구분선 */
+  --link: #1f66c1;      /* 링크 */
+  --soft: #f6f6f6;      /* 연한 배경 상자 */
+  --width: 1040px;      /* 본문 최대 폭 */
+  --body-font: Roboto, system-ui, -apple-system, "Segoe UI", "Noto Sans KR", sans-serif;
+  --brand-font: Oswald, "Arial Narrow", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.7 var(--body-font); }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+[hidden] { display: none !important; }
+.skip { position: absolute; top: -60px; left: 16px; background: #fff; padding: 8px 12px; }
+.skip:focus { top: 8px; z-index: 2; }
+
+/* 상단 바 */
+.bar { background: var(--bar); min-height: 66px; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; }
+.brand { color: #fff; font: 500 21px/1 var(--brand-font); padding: 18px 0; }
+.brand:hover { text-decoration: none; }
+.bar nav { display: flex; flex-wrap: wrap; gap: 4px; }
+.bar nav a { color: #fff; padding: 6px 12px; font-size: 15px; }
+.bar nav a[aria-current="page"] { background: #222; }
+
+/* 본문 */
+.page, .home { max-width: var(--width); margin: 0 auto; padding: 56px 32px 24px; }
+.page { min-height: 65vh; }
+h1, h2, h3, h4, h5 { line-height: 1.35; margin: 2em 0 .7em; font-weight: 700; }
+h1 { font-size: 27px; margin-top: 0; }
+h2 { font-size: 18px; text-transform: uppercase; letter-spacing: .01em; }
+h3 { font-size: 16px; }
+h4 { font-size: 15px; }
+h5 { font-size: 14px; color: var(--muted); }
+p { margin: 0 0 1em; }
+ul { padding-left: 20px; }
+li { margin: 5px 0; }
+ul li::marker { content: "▪  "; }
+hr { border: 0; border-top: 1px dashed var(--line); margin: 34px 0; }
+.lede { font-size: 16px; }
+.meta, .label { color: var(--muted); font-size: 13px; }
+.label { margin-bottom: 4px; }
+.label + h2, .label + h3 { margin-top: 0; }
+blockquote { margin: 20px 0; padding: 2px 20px; border-left: 3px solid var(--ink); background: var(--soft); }
+blockquote p { margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+
+/* 홈: 사진 + 소개 */
+.home { min-height: 70vh; }
+.home:not(.has-photo) { max-width: 760px; }
+.home.has-photo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 36px; align-items: start; }
+.portrait { width: 100%; max-width: 340px; height: auto; display: block; }
+
+/* 개념 검색창 */
+.search { width: 100%; padding: 10px 12px; margin-bottom: 8px; border: 1px solid var(--line); font: inherit; }
+
+.site-footer { max-width: var(--width); margin: 40px auto 0; padding: 20px 32px 32px; color: var(--muted); font-size: 12px; text-align: center; }
+
+@media (max-width: 680px) {
+  .bar { padding: 0 16px; }
+  .brand { padding: 16px 0 6px; width: 100%; }
+  .bar nav { margin: 0 -10px 8px; }
+  .bar nav a { padding: 5px 10px; font-size: 14px; }
+  .page, .home { padding: 32px 20px 16px; }
+  .home.has-photo { grid-template-columns: 1fr; gap: 24px; }
+  table { display: block; overflow-x: auto; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print { .bar, .skip, .search { display: none; } }
