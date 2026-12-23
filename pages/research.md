@@ -4,7 +4,7 @@ title: Research
 permalink: /research/
 ---
 
-## Analyses
+## Working papers
 
 <!-- 새 연구 추가: 아래 "### 제목"부터 "---"까지를 복사해서 붙여넣고 내용만 바꾸기 -->
 
@@ -12,7 +12,7 @@ permalink: /research/
 
 *Monthly CPS, 2011–2025 · Linked transitions and adjusted models · Analysis dated 8 October 2026*
 
-[Analysis](/cps-duration.html) · [Code and data](/cps-duration.html#sources) · [Notes](/notebook.html#note-denominators)
+[Working paper](/cps-duration.html)
 
 Does longer unemployment predict next-month entry into an occupation that typically requires less than a bachelor’s degree? Below-BA entry risk falls with elapsed unemployment in both birth groups. Observed transitions do not identify changes in willingness to accept a lower-match job.
 
@@ -22,7 +22,7 @@ Does longer unemployment predict next-month entry into an occupation that typica
 
 *O\*NET · Felten et al. (2021) · CPS, 2017–2019*
 
-[Analysis](/ai-exposure.html) · [Original project](https://minjtheninja.github.io/ai_immigrant_labor/) · [Notes](/notebook.html#note-exposure)
+[Working paper](https://minjtheninja.github.io/ai_immigrant_labor/)
 
 How does occupational AI exposure differ between immigrant and native-born workers in the United States? The original analysis reports lower average AI exposure among immigrant workers. Exposure alone does not establish displacement or complementarity.
 
