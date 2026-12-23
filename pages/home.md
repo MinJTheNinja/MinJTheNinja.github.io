@@ -12,4 +12,4 @@ As a student, I recognize the importance of learning domain knowledge. I hence c
 Research interests:
 - Labor economics: graduate unemployment, AI exposure, immigrant workers
 
-[Research](/research/) · [Notebook](/notebook.html) · [GitHub](https://github.com/MinJTheNinja)
+[Research](/research/) · [Notes](/notes/) · [GitHub](https://github.com/MinJTheNinja)

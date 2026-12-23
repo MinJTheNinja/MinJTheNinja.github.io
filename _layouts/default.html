@@ -23,7 +23,9 @@
     </nav>
   </header>
   <div id="main">
-    {% if page.chapter %}{{ content }}{% else %}<main class="page">{{ content }}</main>{% endif %}
+    {% if page.chapter %}{{ content }}{% else %}<main class="page">{% if current == "/notes/" %}
+    <nav class="subnav" aria-label="Notes sections">{% for item in site.data.notes %}<a href="{{ item.url }}"{% if page.permalink == item.url %} aria-current="page"{% endif %}>{{ item.name }}</a>{% endfor %}</nav>{% endif %}
+    {{ content }}</main>{% endif %}
   </div>
   <footer class="site-footer">© {{ site.time | date: "%Y" }} {{ site.title }} · <a href="{{ site.github }}">GitHub</a></footer>
 </body>

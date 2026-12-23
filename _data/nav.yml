@@ -5,10 +5,6 @@
   url: /research/
 - name: Notes
   url: /notes/
-- name: Notebook
-  url: /notebook.html
-- name: Journal
-  url: /journal.html
 # CV를 올리려면: assets/cv.pdf 를 넣고 아래 두 줄의 # 을 지우기
 # - name: CV
 #   url: /assets/cv.pdf

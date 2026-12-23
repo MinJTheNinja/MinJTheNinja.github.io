@@ -20,7 +20,7 @@ Data: O*NET · Felten et al. (2021) · IPUMS CPS 2017–2019<br>Overview added 1
 >
 > **Scope.** This is a descriptive exposure comparison. The historical worker-level assignment uses a coarse two-digit mapping, limiting within-group detail.
 >
-> [Read the original analysis →](https://minjtheninja.github.io/ai_immigrant_labor/) · [Interpretation limits ↓](#limits) · [Related reasoning note →](/notebook.html#note-exposure)
+> [Read the original analysis →](https://minjtheninja.github.io/ai_immigrant_labor/) · [Interpretation limits ↓](#limits)
 
 ## Locate exposure before interpreting outcomes. {#question}
 
@@ -60,13 +60,6 @@ The index predates the diffusion of ChatGPT. These estimates should not be read 
 > **Supported:** a reported exposure difference under this mapping and index vintage.
 >
 > **Still open:** how that exposure translates into changes in tasks, earnings, or employment.
-
-## From a measure to the next question. {#connections}
-
-- [Measurement note: exposure and labor-market outcomes](/notebook.html#note-exposure)
-- [Concept: occupational AI exposure](/notebook.html#concept-aioe)
-- [Open question: exposure, complementarity, and observed outcomes](/notebook.html#idea-ai-outcomes)
-- [Journal: clarify the public research question](/journal.html#entry-exposure)
 
 ## Follow the underlying work. {#sources}
 

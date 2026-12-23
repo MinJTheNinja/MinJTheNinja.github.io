@@ -57,8 +57,10 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
 .home { max-width: 760px; min-height: 70vh; }
 .portrait { width: 200px; max-width: 100%; height: auto; display: block; margin-bottom: 28px; }
 
-/* 개념 검색창 */
-.search { width: 100%; padding: 10px 12px; margin-bottom: 8px; border: 1px solid var(--line); font: inherit; }
+/* Notes 하위 메뉴 */
+.subnav { display: flex; flex-wrap: wrap; gap: 6px 20px; border-bottom: 1px solid var(--line); padding-bottom: 10px; margin-bottom: 36px; }
+.subnav a { color: var(--muted); }
+.subnav a[aria-current="page"] { color: var(--ink); font-weight: 700; }
 
 .site-footer { max-width: var(--width); margin: 40px auto 0; padding: 20px 32px 32px; color: var(--muted); font-size: 12px; text-align: center; }
 
@@ -71,4 +73,4 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
   table { display: block; overflow-x: auto; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-@media print { .bar, .skip, .search { display: none; } }
+@media print { .bar, .skip, .subnav { display: none; } }

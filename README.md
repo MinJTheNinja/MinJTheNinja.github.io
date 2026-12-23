@@ -10,8 +10,9 @@ GitHub에서 파일 열기 → 오른쪽 위 연필(✏️) 아이콘 → 수정
 |---|---|
 | 홈 자기소개, 사진 | `pages/home.md` |
 | 연구 목록 | `pages/research.md` |
-| 공부 노트, Toolkit | `pages/notes.md` |
-| Notebook / Journal | `pages/notebook.md`, `pages/journal.md` |
+| Notes 첫 화면, Toolkit | `pages/notes.md` |
+| 과목별 노트 | `pages/notes-micro.md`, `pages/notes-macro.md`, `pages/notes-econometrics.md` |
+| Notes 하위 메뉴 | `_data/notes.yml` |
 | AI exposure 글 | `pages/ai-exposure.md` |
 | 상단 메뉴 | `_data/nav.yml` |
 | 이름, 사이트 설명 | `_config.yml` |
@@ -51,7 +52,7 @@ permalink: /teaching/
 ### 주의
 
 - 파일 맨 위 `---` 사이의 설정 줄은 지우지 않기.
-- `{#note-denominators}` 같은 표시는 다른 페이지 링크가 가리키는 이름표라서 그대로 두기.
+- `{#limits}` 같은 표시는 다른 곳의 링크가 가리키는 이름표라서 그대로 두기.
 - `cps-duration.html`은 `render_chapter.py`가 만드는 파일. 글을 바꾸려면 `chapter.template.html`도 같이 바꿔야 함.
 - 저장했는데 반영이 안 되면 저장소의 **Actions** 탭에서 빌드 오류 확인.
 
