@@ -1,5 +1,6 @@
 ---
 title: "OLS 추정량의 대표본 특성"
+date: 2026-08-08
 series: "다중회귀분석"
 part: 2
 topic: ols

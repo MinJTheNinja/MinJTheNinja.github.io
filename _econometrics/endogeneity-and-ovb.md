@@ -1,5 +1,6 @@
 ---
 title: "내생성과 OVB"
+date: 2026-08-09
 series: "다중회귀분석"
 part: 3
 topic: causality

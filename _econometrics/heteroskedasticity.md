@@ -1,5 +1,6 @@
 ---
 title: "이분산"
+date: 2026-08-16
 series: "고전적 가정의 붕괴"
 part: 1
 topic: diagnostics

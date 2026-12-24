@@ -1,5 +1,6 @@
 ---
 title: "시계열 자료 분석"
+date: 2026-08-17
 series: "고전적 가정의 붕괴"
 part: 3
 topic: time-series

@@ -1,5 +1,6 @@
 ---
 title: "LAD 추정량"
+date: 2026-08-14
 series: "다중회귀분석"
 part: 10
 topic: ols

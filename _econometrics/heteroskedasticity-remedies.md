@@ -1,5 +1,6 @@
 ---
 title: "이분산의 해결책"
+date: 2026-08-16
 series: "고전적 가정의 붕괴"
 part: 2
 topic: diagnostics

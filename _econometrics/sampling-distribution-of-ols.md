@@ -1,5 +1,6 @@
 ---
 title: "OLS 추정량의 표본분포"
+date: 2026-08-13
 series: "다중회귀분석"
 part: 8
 topic: ols

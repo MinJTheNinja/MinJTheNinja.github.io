@@ -1,5 +1,6 @@
 ---
 title: "다중공선성"
+date: 2026-08-12
 series: "다중회귀분석"
 part: 7
 topic: diagnostics

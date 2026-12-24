@@ -1,5 +1,6 @@
 ---
 title: "고전적 가정과 가우스 마르코프 정리"
+date: 2026-08-07
 series: "다중회귀분석"
 part: 1
 topic: ols

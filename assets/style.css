@@ -68,11 +68,10 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
 .topics { position: sticky; top: 24px; display: flex; flex-direction: column; }
 .topics a { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); color: var(--muted); }
 .topics a[aria-current] { color: var(--ink); font-weight: 700; }
-.entry { display: flex; gap: 24px; justify-content: space-between; padding: 24px 0; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
-.entry h2 { font-size: 20px; text-transform: none; margin: 0 0 6px; }
+.entry { display: flex; gap: 24px; align-items: baseline; padding: 16px 0; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+.entry h2 { flex: 1; font-size: 20px; text-transform: none; margin: 0; }
 .entry h2 a { color: var(--ink); }
-.entry p { margin: 0 0 6px; }
-.entry .label { margin-bottom: 2px; }
+.entry time { color: var(--muted); font-size: 14px; white-space: nowrap; }
 .entry img { width: 168px; height: 112px; object-fit: cover; flex: none; }
 
 /* Econometrics 글 한 편: 본문 + 오른쪽 목차 */
