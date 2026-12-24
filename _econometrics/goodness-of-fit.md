@@ -14,7 +14,7 @@ lang: ko
 ## (1) RMSE (Root Mean Squared Error)
 
 $$
-\sqrt{\frac{\Sigma \hat{u}_i^2}{n-k}}
+\sqrt{\frac{\Sigma \hat{u}_i^2}{n-k-1}}
 $$
 
 Standard Error of Regression이라고도 부른다. 잔차제곱합($$\Sigma \hat{u}_i^2$$)이 작은 모형일수록 데이터를 잘 설명하는 모형이다.
@@ -62,7 +62,7 @@ $$
 ## (3) Adjusted R²
 
 $$
-R^2 = 1 - \frac{\frac{RSS}{n-k-1}}{\frac{TSS}{n-1}}
+\overline{R}^2 = 1 - \frac{\frac{RSS}{n-k-1}}{\frac{TSS}{n-1}}
 $$
 
 RSS와 TSS를 각자의 자유도로 나누어 줌으로써 자유도 보정이 되지 않는 결정계수의 문제점을 해결한다.

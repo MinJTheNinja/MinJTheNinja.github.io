@@ -18,7 +18,7 @@ lang: ko
 설명변수의 변동성이 부족하면 추정량의 정확도가 떨어진다.
 
 $$
-Var\left(\hat{\beta}_1,\ X\right) = \frac{\sigma^2}{\Sigma \left(x_i - \overline{x}\right)^2}
+Var\left(\hat{\beta}_1 \mid X\right) = \frac{\sigma^2}{\Sigma \left(x_i - \overline{x}\right)^2}
 $$
 
 설명변수의 변동성이 부족하다는 것은 위 분수의 분모가 작아진다는 것을 의미하고 회귀계수의 분산이 증가한다. 즉, 정확도가 감소한다. 직관적으로 이해할 수도 있다. 시소를 상상해 보자. 시소의 기둥이 모여있다면 시소 양 끝에 조금이라도 무게 변화가 있을 시 기울기가 쉽게 바뀔 것이다. 하지만 시소의 받침이 퍼져있다면 웬만한 무게로는 기울기가 꿈쩍도 하지 않을 것이다.
@@ -28,7 +28,7 @@ $$
 다중공선성하에서 OLS 추정량의 분산은 다음과 같다.
 
 $$
-Var\left(\hat{\beta}_1,\ X\right) = \frac{\sigma^2}{\Sigma \hat{r}_i^2}
+Var\left(\hat{\beta}_1 \mid X\right) = \frac{\sigma^2}{\Sigma \hat{r}_i^2}
 $$
 
 $$
@@ -46,16 +46,16 @@ $$
 다중공선성은 VIF(Variance Inflation Factor: 분산 팽창 인자)를 통해 탐지된다. VIF는 설명변수의 개수만큼 존재한다.
 
 $$
-VIF = \frac{1}{1-R^2}
+VIF_j = \frac{1}{1-R_j^2}
 $$
 
 $$
-Var\left(\hat{\beta},\ X\right) = \frac{\sigma^2}{\Sigma \left(\hat{x} - \overline{x}\right)\left(1-R^2\right)}
+Var\left(\hat{\beta}_j \mid X\right) = \frac{\sigma^2}{\Sigma \left(x_{ij} - \overline{x}_j\right)^2\left(1-R_j^2\right)}
 $$
 
 이므로 VIF는 다중공선성이 없었을 때와 비교하여 분산이 몇 배 커졌는지를 나타낸다. 일반적으로 VIF가 10 이상이라면 다중공선성 문제가 심각하다고 판단한다.
 
-$$R$$은 각 설명변수를 다른 모든 설명변수에 대해 회귀했을 때 선형관계의 강도를 나타낸다.
+$$R_j^2$$은 각 설명변수를 다른 모든 설명변수에 대해 회귀했을 때 선형관계의 강도를 나타낸다.
 
 ## 해결책
 

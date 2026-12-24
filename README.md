@@ -14,6 +14,7 @@ GitHub에서 파일 열기 → 오른쪽 위 연필(✏️) 아이콘 → 수정
 | 과목별 노트 | `pages/notes-micro.md`, `pages/notes-macro.md` |
 | Econometrics 글 | `_econometrics/` 폴더 (파일 하나 = 글 하나) |
 | Econometrics 주제 목록 | `_data/econometrics_topics.yml` |
+| Econometrics 시리즈 순서 | `_data/econometrics_series.yml` |
 | Notes 하위 메뉴 | `_data/notes.yml` |
 | AI exposure 글 | `pages/ai-exposure.md` |
 | 상단 메뉴 | `_data/nav.yml` |
