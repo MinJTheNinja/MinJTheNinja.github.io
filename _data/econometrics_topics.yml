@@ -1,0 +1,12 @@
+# Econometrics 주제 목록. 여기 순서대로 왼쪽 메뉴에 표시됨.
+# 주제를 추가하려면 두 줄(id, name)을 복사. 글이 없는 주제는 사이트에 보이지 않음.
+- id: ols
+  name: Estimation & inference
+- id: causality
+  name: Causality
+- id: specification
+  name: Model specification
+- id: diagnostics
+  name: Fit & diagnostics
+- id: time-series
+  name: Time series
