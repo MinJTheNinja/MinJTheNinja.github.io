@@ -1,0 +1,27 @@
+---
+layout: default
+title: Econometrics
+permalink: /notes/econometrics/
+section: /notes/
+---
+{% assign posts = site.econometrics | sort: "date" | reverse %}
+<div class="notes-index">
+  <nav class="topics" aria-label="Topics">
+    <a href="#topic-" aria-current="true">All <span>{{ posts.size }}</span></a>
+    {% for t in site.data.econometrics_topics %}{% assign n = posts | where: "topic", t.id | size %}{% if n > 0 %}<a href="#topic-{{ t.id }}">{{ t.name }} <span>{{ n }}</span></a>
+    {% endif %}{% endfor %}
+  </nav>
+  <div>
+    <h1>Econometrics</h1>
+    {% for p in posts %}{% assign t = site.data.econometrics_topics | where: "id", p.topic | first %}
+    <article class="entry" id="{{ p.slug }}" data-topic="{{ p.topic }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>
+      <div>
+        <h2><a href="{{ p.url }}">{{ p.title | escape }}</a></h2>
+        {% if p.summary %}<p>{{ p.summary | escape }}</p>{% endif %}
+        <p class="meta">{{ t.name | default: p.topic }} · <time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%-d %B %Y" }}</time></p>
+      </div>
+      {% if p.image %}<img src="{{ p.image }}" alt="" loading="lazy">{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</div>

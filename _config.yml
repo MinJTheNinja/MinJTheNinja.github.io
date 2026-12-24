@@ -3,6 +3,15 @@ title: Minjong Sung          # 왼쪽 위에 표시되는 이름
 description: "Minjong Sung: research in monetary and labor economics, and notes on microeconomics, macroeconomics, and econometrics."
 github: https://github.com/MinJTheNinja
 
+# Econometrics 글: _econometrics 폴더의 파일 하나 = 글 하나
+collections:
+  econometrics:
+    output: true
+    permalink: /notes/econometrics/:name/
+defaults:
+  - scope: { path: "", type: econometrics }
+    values: { layout: note, section: /notes/ }
+
 # 아래 파일들은 웹사이트로 만들지 않음 (템플릿 + 설명서)
 exclude:
   - chapter.template.html
