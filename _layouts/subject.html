@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{% comment %}왼쪽 메뉴는 본문의 ### 제목에서 자동으로 만들어짐{% endcomment %}{% assign heads = content | split: '<h3 id="' %}
+<div class="notes-index">
+  <nav class="topics" aria-label="Notes on this page">
+    {% for h in heads offset: 1 %}{% assign id = h | split: '"' | first %}{% assign name = h | split: '</h3>' | first | split: '>' | last %}<a href="#{{ id }}">{{ name }}</a>
+    {% endfor %}
+  </nav>
+  <div class="subject-body">
+    <h1>{{ page.title | escape }}</h1>
+    {{ content }}
+  </div>
+</div>

@@ -1,11 +1,9 @@
 ---
-layout: page
+layout: subject
 title: Macro Econ
 permalink: /notes/macro/
 section: /notes/
 ---
-
-## Macro Econ
 
 ### Nominal and real balances
 
