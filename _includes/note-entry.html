@@ -1,10 +1,4 @@
-{% assign p = include.p %}{% assign t = site.data.econometrics_topics | where: "id", p.topic | first %}
-<article class="entry" id="{{ p.slug }}" data-topic="{{ p.topic }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>
-  <div>
-    {% if p.series %}<p class="label">{{ p.series | escape }} {{ p.part }}</p>{% endif %}
-    <h2><a href="{{ p.url }}">{{ p.title | escape }}</a></h2>
-    {% if p.summary %}<p>{{ p.summary | escape }}</p>{% endif %}
-    <p class="meta">{{ t.name | default: p.topic | escape }}{% include note-date.html p=p sep=" · " %}</p>
-  </div>
+{% assign p = include.p %}<article class="entry" id="{{ p.slug }}" data-topic="{{ p.topic }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>
+  <h2><a href="{{ p.url }}">{{ p.title | escape }}</a></h2>
   {% if p.image %}<img src="{{ p.image }}" alt="" loading="lazy">{% endif %}
 </article>
