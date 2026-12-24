@@ -62,6 +62,16 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
 .subnav a { color: var(--muted); }
 .subnav a[aria-current] { color: var(--ink); font-weight: 700; }
 
+/* Notes 첫 화면: 왼쪽 과목 이름 + 오른쪽 노트 제목 */
+.notes-title { font-size: 30px; line-height: 1.3; margin-bottom: 28px; }
+.subject { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 0 56px; padding: 20px 0 32px; border-top: 1px solid var(--ink); }
+.subject h2 { font-size: 20px; text-transform: none; margin: 8px 0; }
+.subject h2 a { color: var(--ink); }
+.subject-note { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 10px 0; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 16px; }
+.subject-note:last-child { border-bottom: 0; }
+.subject-note time { color: var(--muted); font-size: 14px; white-space: nowrap; }
+.subject-all { display: inline-block; margin-top: 14px; }
+
 /* Econometrics 글 목록: 왼쪽 주제 메뉴 + 오른쪽 글 목록 */
 .notes-index { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 56px; align-items: start; }
 .notes-index h1, .note h1 { font-size: 30px; line-height: 1.3; margin-bottom: 12px; }
@@ -102,7 +112,7 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
   table { display: block; overflow-x: auto; }
 }
 @media (max-width: 900px) {
-  .notes-index, .note { display: block; }
+  .notes-index, .note, .subject { display: block; }
   .topics { position: static; flex-flow: row wrap; gap: 0 18px; margin-bottom: 28px; }
   .topics a { border: 0; }
   .note .toc { position: static; margin: 24px 0; padding: 12px 16px; background: var(--soft); }

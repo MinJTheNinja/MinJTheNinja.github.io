@@ -10,7 +10,7 @@ GitHub에서 파일 열기 → 오른쪽 위 연필(✏️) 아이콘 → 수정
 |---|---|
 | 홈 자기소개, 사진 | `pages/home.md` |
 | 연구 목록 | `pages/research.md` |
-| Notes 첫 화면 | `pages/notes.md` |
+| Notes 첫 화면 | `pages/notes.html` (과목 순서는 `_data/notes.yml`, 노트 제목은 각 과목 페이지에서 자동으로 가져옴) |
 | 과목별 노트 | `pages/notes-micro.md`, `pages/notes-macro.md` |
 | Econometrics 글 | `_econometrics/` 폴더 (파일 하나 = 글 하나) |
 | Econometrics 주제 목록 | `_data/econometrics_topics.yml` |

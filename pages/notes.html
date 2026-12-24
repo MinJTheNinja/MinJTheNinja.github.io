@@ -1,0 +1,20 @@
+---
+layout: default
+title: Notes
+permalink: /notes/
+---
+<h1 class="notes-title">Notes</h1>
+{% comment %}과목은 _data/notes.yml 순서대로 나오고, 노트 제목은 각 과목 페이지의 ### 제목에서 자동으로 가져옴{% endcomment %}
+{% for s in site.data.notes %}{% unless s.url == "/notes/" %}
+<section class="subject">
+  <h2><a href="{{ s.url }}">{{ s.name | escape }}</a></h2>
+  <div>
+    {% if s.url == "/notes/econometrics/" %}{% assign posts = site.econometrics | sort: "part" | sort: "date" | reverse %}
+    {% for p in posts limit: 5 %}<a class="subject-note" href="{{ p.url }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}><span>{{ p.title | escape }}</span>{% include note-date.html p=p %}</a>
+    {% endfor %}<a class="subject-all" href="{{ s.url }}">All {{ posts.size }} notes</a>
+    {% else %}{% assign subject = site.pages | where: "url", s.url | first %}{% assign heads = subject.content | markdownify | split: '<h3 id="' %}
+    {% for h in heads offset: 1 %}{% assign id = h | split: '"' | first %}{% assign name = h | split: '</h3>' | first | split: '>' | last %}<a class="subject-note" href="{{ s.url }}#{{ id }}"><span>{{ name }}</span></a>
+    {% endfor %}{% endif %}
+  </div>
+</section>
+{% endunless %}{% endfor %}
