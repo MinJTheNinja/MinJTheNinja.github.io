@@ -1,14 +1,19 @@
 ---
 layout: default
 ---
-{% comment %}왼쪽 메뉴는 본문의 ### 제목에서 자동으로 만들어짐{% endcomment %}{% assign heads = content | split: '<h3 id="' %}
+{% assign posts = site[page.subject] %}{% assign topics = site.data.topics[page.subject] %}
 <div class="notes-index">
-  <nav class="topics" aria-label="Notes on this page">
-    {% for h in heads offset: 1 %}{% assign id = h | split: '"' | first %}{% assign name = h | split: '</h3>' | first | split: '>' | last %}<a href="#{{ id }}">{{ name }}</a>
-    {% endfor %}
+  <nav class="topics" aria-label="Topics">
+    <a href="#topic-" aria-current="true">All <span>{{ posts.size }}</span></a>
+    {% for t in topics %}{% assign n = posts | where: "topic", t.id | size %}{% if n > 0 %}<a href="#topic-{{ t.id }}">{{ t.name | escape }} <span>{{ n }}</span></a>
+    {% endif %}{% endfor %}
   </nav>
-  <div class="subject-body">
+  <div>
     <h1>{{ page.title | escape }}</h1>
-    {{ content }}
+    {% for name in site.data.series %}{% assign parts = posts | where: "series", name | sort: "part" %}{% for p in parts %}{% include note-entry.html p=p %}{% endfor %}{% endfor %}
+    {% assign groups = posts | where_exp: "p", "p.series != nil" | group_by: "series" | sort: "name" %}
+    {% for g in groups %}{% unless site.data.series contains g.name %}{% assign parts = g.items | sort: "part" %}{% for p in parts %}{% include note-entry.html p=p %}{% endfor %}{% endunless %}{% endfor %}
+    {% assign singles = posts | where_exp: "p", "p.series == nil" %}{% include notes-by-date.html posts=singles %}
+    {% for p in sorted %}{% include note-entry.html p=p %}{% endfor %}
   </div>
 </div>
