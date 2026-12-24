@@ -1,5 +1,6 @@
 ---
 title: "적합도"
+date: 2026-08-10
 series: "다중회귀분석"
 part: 5
 topic: diagnostics

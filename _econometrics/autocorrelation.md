@@ -1,5 +1,6 @@
 ---
 title: "자기상관"
+date: 2026-08-18
 series: "고전적 가정의 붕괴"
 part: 4
 topic: time-series

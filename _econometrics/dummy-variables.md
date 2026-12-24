@@ -1,5 +1,6 @@
 ---
 title: "더미변수"
+date: 2026-08-11
 series: "다중회귀분석"
 part: 6
 topic: specification

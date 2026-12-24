@@ -1,5 +1,6 @@
 ---
 title: "Specification 문제"
+date: 2026-08-10
 series: "다중회귀분석"
 part: 4
 topic: specification

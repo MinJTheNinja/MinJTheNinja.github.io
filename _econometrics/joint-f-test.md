@@ -1,5 +1,6 @@
 ---
 title: "F 결합 검정"
+date: 2026-08-13
 series: "다중회귀분석"
 part: 9
 topic: ols
