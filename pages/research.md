@@ -13,13 +13,6 @@ Working paper
 
 Do U.S. states with higher AI exposure introduce more labor regulation bills, and does the geographic concentration of industry shape that link? In a fixed-effects panel of the 50 states from 2019 to 2025, AI exposure in high-wage occupations is positively associated with bill introductions, and the association is weaker where industry is more concentrated. Statistical significance weakens once union variables are controlled for.
 
-### Population Aging, AI, and the Financing of South Korea’s National Pension
-
-Working paper · with 변유민
-{: .meta}
-
-How much productivity growth would AI need to deliver to keep pension contributions whole if it also lowers labor’s share of income? In the baseline of a two-period overlapping generations model, a 15% fall in the labor share requires total factor productivity to rise by about 7.39% to maintain contribution revenue.
-
 ### Skill Dynamics and Labor Misallocation
 
 Working paper
