@@ -1,13 +1,13 @@
 ---
 layout: default
 ---
-{% assign t = site.data.econometrics_topics | where: "id", page.topic | first %}
-{% if page.series %}{% assign posts = site.econometrics | where: "series", page.series | sort: "part" %}{% assign set = page.series %}{% else %}{% assign posts = site.econometrics | where: "topic", page.topic | where_exp: "p", "p.series == nil" | sort: "date" %}{% assign set = t.name %}{% endif %}
+{% assign subject = page.collection %}{% assign t = site.data.topics[subject] | where: "id", page.topic | first %}
+{% if page.series %}{% assign posts = site[subject] | where: "series", page.series | sort: "part" %}{% assign set = page.series %}{% else %}{% assign posts = site[subject] | where: "topic", page.topic | where_exp: "p", "p.series == nil" | sort: "part" | sort: "date" %}{% assign set = t.name %}{% endif %}
 {% assign older = nil %}{% assign newer = nil %}{% assign found = false %}
 {% for p in posts %}{% if p.url == page.url %}{% assign found = true %}{% elsif found == false %}{% assign older = p %}{% elsif newer == nil %}{% assign newer = p %}{% endif %}{% endfor %}
 <article class="note">
   <header>
-    <p class="label"><a href="/notes/econometrics/#topic-{{ page.topic }}">{{ t.name | default: page.topic | escape }}</a>{% if page.series %} · {{ page.series | escape }} {{ page.part }}{% endif %}</p>
+    <p class="label"><a href="/notes/{{ subject }}/#topic-{{ page.topic }}">{{ t.name | default: page.topic | escape }}</a>{% if page.series %} · {{ page.series | escape }} {{ page.part }}{% endif %}</p>
     <h1>{{ page.title | escape }}</h1>
     <p class="meta">{% include note-date.html p=page %}{% if page.source %} · <a href="{{ page.source }}">Original post</a>{% endif %}</p>
   </header>
@@ -16,7 +16,7 @@ layout: default
   <nav class="note-nav" aria-label="More notes">
     {% if older %}<a href="{{ older.url }}"><span>Previous in {{ set | escape }}</span>{{ older.title | escape }}</a>{% endif %}
     {% if newer %}<a class="newer" href="{{ newer.url }}"><span>Next in {{ set | escape }}</span>{{ newer.title | escape }}</a>{% endif %}
-    {% unless older or newer %}<a href="/notes/econometrics/">All econometrics notes</a>{% endunless %}
+    {% unless older or newer %}<a href="/notes/{{ subject }}/">All {{ subject }} notes</a>{% endunless %}
   </nav>
 </article>
 {% if content contains '\(' or content contains '\[' %}<script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js" async></script>{% endif %}

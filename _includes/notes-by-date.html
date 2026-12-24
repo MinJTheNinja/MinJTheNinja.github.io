@@ -1,0 +1,1 @@
+{% comment %}include.posts를 최신순으로 정렬해 sorted에 담음. 날짜 없는 글은 맨 뒤에 part 순서로 둠{% endcomment %}{% assign dated = include.posts | where_exp: "p", "p.date < site.time" | sort: "part" | sort: "date" | reverse %}{% assign undated = include.posts | where_exp: "p", "p.date >= site.time" | sort: "part" %}{% assign sorted = dated | concat: undated %}

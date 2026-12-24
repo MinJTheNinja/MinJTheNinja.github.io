@@ -10,11 +10,10 @@ GitHub에서 파일 열기 → 오른쪽 위 연필(✏️) 아이콘 → 수정
 |---|---|
 | 홈 자기소개, 사진 | `pages/home.md` |
 | 연구 목록 | `pages/research.md` |
-| Notes 첫 화면 | `pages/notes.html` (과목 순서는 `_data/notes.yml`, 노트 제목은 각 과목 페이지에서 자동으로 가져옴) |
-| 과목별 노트 | `pages/notes-micro.md`, `pages/notes-macro.md` (`### 제목`을 쓰면 새 노트가 되고 왼쪽 메뉴에도 나옴) |
-| Econometrics 글 | `_econometrics/` 폴더 (파일 하나 = 글 하나) |
-| Econometrics 주제 목록 | `_data/econometrics_topics.yml` |
-| Econometrics 시리즈 순서 | `_data/econometrics_series.yml` |
+| Notes 첫 화면 | `pages/notes.html` (과목별 최신 글을 자동으로 표시) |
+| 과목별 글 | `_micro/`, `_macro/`, `_econometrics/` 폴더 (파일 하나 = 글 하나) |
+| 과목별 주제 목록 | `_data/topics.yml` |
+| 시리즈 순서 | `_data/series.yml` |
 | Notes 하위 메뉴 | `_data/notes.yml` |
 | AI exposure 글 | `pages/ai-exposure.md` |
 | 상단 메뉴 | `_data/nav.yml` |
@@ -40,10 +39,10 @@ GitHub에서 파일 열기 → 오른쪽 위 연필(✏️) 아이콘 → 수정
 1. `assets` 폴더 → **Add file → Upload files** 로 `photo.jpg` 올리기
 2. `pages/home.md` 의 `photo:` 줄을 `photo: /assets/photo.jpg` 로 바꾸기
 
-### Econometrics 새 글 올리기
+### 새 글 올리기
 
-1. `_templates/econometrics-post.md` 내용을 복사
-2. `_econometrics` 폴더 → **Add file → Create new file** → 파일 이름은 영어로 (`omitted-variable-bias.md` → 주소가 `/notes/econometrics/omitted-variable-bias/`)
+1. `_templates/note.md` 내용을 복사
+2. 과목 폴더(`_micro`, `_macro`, `_econometrics`) → **Add file → Create new file** → 파일 이름은 영어로 (`omitted-variable-bias.md` → 주소가 `/notes/econometrics/omitted-variable-bias/`)
 3. 붙여넣고 제목, 날짜, 주제, 요약, 본문을 채운 뒤 **Commit changes**
 
 목록, 주제별 글 수, 목차, 이전/다음 글은 자동으로 만들어짐. `series`와 `part`를 쓰면 시리즈 순서대로 묶이고, `date`를 빼면 날짜가 표시되지 않음. 날짜가 미래면 그날이 지나고 다시 빌드될 때까지 보이지 않음.

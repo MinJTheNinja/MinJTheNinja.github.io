@@ -6,7 +6,7 @@
   var key = location.hash.slice(1);
   if (location.pathname === '/' && old[key]) { location.replace(old[key]); return; }
 
-  // Econometrics 목록: 왼쪽 주제를 누르면 그 주제의 글만 표시
+  // 과목별 글 목록: 왼쪽 주제를 누르면 그 주제의 글만 표시
   var topics = document.querySelector('.topics');
   if (topics) {
     var show = function () {
