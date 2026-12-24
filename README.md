@@ -11,7 +11,7 @@ GitHub에서 파일 열기 → 오른쪽 위 연필(✏️) 아이콘 → 수정
 | 홈 자기소개, 사진 | `pages/home.md` |
 | 연구 목록 | `pages/research.md` |
 | Notes 첫 화면 | `pages/notes.html` (과목별 최신 글을 자동으로 표시) |
-| 과목별 글 | `_micro/`, `_macro/`, `_econometrics/` 폴더 (파일 하나 = 글 하나) |
+| 과목별 글 | `_micro/`, `_macro/`, `_econometrics/`, `_r/` 폴더 (파일 하나 = 글 하나) |
 | 과목별 주제 목록 | `_data/topics.yml` |
 | 시리즈 순서 | `_data/series.yml` |
 | Notes 하위 메뉴 | `_data/notes.yml` |
@@ -46,6 +46,14 @@ GitHub에서 파일 열기 → 오른쪽 위 연필(✏️) 아이콘 → 수정
 3. 붙여넣고 제목, 날짜, 주제, 요약, 본문을 채운 뒤 **Commit changes**
 
 목록, 주제별 글 수, 목차, 이전/다음 글은 자동으로 만들어짐. `series`와 `part`를 쓰면 시리즈 순서대로 묶이고, `date`를 빼면 날짜가 표시되지 않음. 날짜가 미래면 그날이 지나고 다시 빌드될 때까지 보이지 않음.
+
+### R 분석 올리기
+
+1. `assets/r` 폴더에 R 파일, 결과보고서(PDF나 HTML), 그래프를 올리기
+2. `_templates/r-analysis.md` 내용을 복사해 `_r` 폴더에 새 파일로 만들기 (예: `_r/wage-gap.md`)
+3. `files:` 아래에 올린 파일 이름을 적으면 글 맨 아래에 파일 목록이 나옴
+
+이 저장소는 공개라서 올린 파일은 누구나 받을 수 있음. 재배포가 금지된 원자료는 올리지 않기.
 
 ### 새 페이지 만들기
 

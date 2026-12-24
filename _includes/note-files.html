@@ -1,0 +1,6 @@
+{% if page.files %}
+<h2 id="files">Files</h2>
+<ul class="files">{% for f in page.files %}{% assign ext = f.path | split: "." | last %}{% assign name = f.path | split: "/" | last %}{% assign href = f.path %}{% if ext == "Rmd" or ext == "qmd" %}{% assign href = site.repo_files | append: f.path %}{% endif %}
+  <li><a href="{{ href }}">{{ f.name | escape }}</a><span>{{ name }}</span></li>{% endfor %}
+</ul>
+{% endif %}

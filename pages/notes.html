@@ -5,7 +5,7 @@ permalink: /notes/
 ---
 <h1 class="notes-title">Notes</h1>
 {% comment %}과목은 _data/notes.yml 순서대로, 과목마다 최신 글 5편까지 표시{% endcomment %}
-{% for s in site.data.notes %}{% unless s.url == "/notes/" %}{% assign subject = s.url | split: "/" | last %}{% assign posts = site[subject] %}{% include notes-by-date.html posts=posts %}
+{% for s in site.data.notes %}{% unless s.url == "/notes/" %}{% assign subject = s.url | split: "/" | last %}{% assign posts = site[subject] %}{% include notes-by-date.html posts=posts %}{% if posts.size > 0 %}
 <section class="subject">
   <h2><a href="{{ s.url }}">{{ s.name | escape }}</a></h2>
   <div>
@@ -13,4 +13,4 @@ permalink: /notes/
     {% endfor %}{% if posts.size > 5 %}<a class="subject-all" href="{{ s.url }}">All {{ posts.size }} notes</a>{% endif %}
   </div>
 </section>
-{% endunless %}{% endfor %}
+{% endif %}{% endunless %}{% endfor %}
