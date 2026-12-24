@@ -84,6 +84,12 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
 .entry time { color: var(--muted); font-size: 14px; white-space: nowrap; }
 .entry img { width: 168px; height: 112px; object-fit: cover; flex: none; }
 
+/* Micro, Macro: 왼쪽 메뉴 + 노트 본문 */
+.subject-body h1 { margin-bottom: 20px; }
+.subject-body h3 { font-size: 20px; margin: 36px 0 12px; padding-top: 20px; border-top: 1px solid var(--line); }
+.subject-body h1 + h3 { margin-top: 0; }
+.subject-body { font-size: 16px; }
+
 /* Econometrics 글 한 편: 본문 + 오른쪽 목차 */
 .note { display: grid; grid-template-columns: minmax(0, 680px) 200px; gap: 0 72px; align-items: start; }
 .note > * { grid-column: 1; }

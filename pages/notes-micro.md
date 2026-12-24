@@ -1,11 +1,9 @@
 ---
-layout: page
+layout: subject
 title: Micro Econ
 permalink: /notes/micro/
 section: /notes/
 ---
-
-## Micro Econ
 
 ### Budget constraint
 
