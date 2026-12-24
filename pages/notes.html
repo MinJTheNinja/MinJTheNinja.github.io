@@ -9,6 +9,7 @@ permalink: /notes/
 <section class="subject">
   <h2><a href="{{ s.url }}">{{ s.name | escape }}</a></h2>
   <div>
+    {% if s.about %}<div class="subject-about">{{ s.about | markdownify }}</div>{% endif %}
     {% for p in sorted limit: 5 %}<a class="subject-note" href="{{ p.url }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}><span>{{ p.title | escape }}</span>{% include note-date.html p=p %}</a>
     {% endfor %}{% if posts.size > 5 %}<a class="subject-all" href="{{ s.url }}">All {{ posts.size }} notes</a>{% endif %}
   </div>
