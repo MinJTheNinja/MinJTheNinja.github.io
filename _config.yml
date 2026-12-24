@@ -2,8 +2,9 @@
 title: Minjong Sung          # 왼쪽 위에 표시되는 이름
 description: "Minjong Sung: research in monetary and labor economics, and notes on microeconomics, macroeconomics, and econometrics."
 github: https://github.com/MinJTheNinja
+repo_files: https://github.com/MinJTheNinja/minjtheninja.github.io/blob/main
 
-# 노트: _micro, _macro, _econometrics 폴더의 파일 하나 = 글 하나
+# 노트: _micro, _macro, _econometrics, _r 폴더의 파일 하나 = 글 하나
 collections:
   micro:
     output: true
@@ -14,6 +15,9 @@ collections:
   econometrics:
     output: true
     permalink: /notes/econometrics/:name/
+  r:
+    output: true
+    permalink: /notes/r/:name/
 defaults:
   - scope: { path: "", type: micro }
     values: { layout: note, section: /notes/ }
@@ -21,9 +25,13 @@ defaults:
     values: { layout: note, section: /notes/ }
   - scope: { path: "", type: econometrics }
     values: { layout: note, section: /notes/ }
+  - scope: { path: "", type: r }
+    values: { layout: note, section: /notes/ }
 
 # 아래 파일들은 웹사이트로 만들지 않음 (템플릿 + 설명서)
 exclude:
+  - "**/*.Rmd"   # 사이트가 변환해 버리므로 제외. 글에서는 GitHub 파일로 연결됨
+  - "**/*.qmd"
   - chapter.template.html
   - README.md
   - "README (1).md"

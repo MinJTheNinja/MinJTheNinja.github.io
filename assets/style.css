@@ -91,6 +91,8 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
 .entry time { color: var(--muted); font-size: 14px; white-space: nowrap; }
 .entry img { width: 168px; height: 112px; object-fit: cover; flex: none; }
 
+.empty { color: var(--muted); padding-top: 16px; border-top: 1px solid var(--line); }
+
 /* 글 한 편: 본문 + 오른쪽 목차 */
 .note { display: grid; grid-template-columns: minmax(0, 680px) 200px; gap: 0 72px; align-items: start; }
 .note > * { grid-column: 1; }
@@ -101,6 +103,12 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
 .note-body img { display: block; max-width: 100%; height: auto; margin: 24px auto; }
 .note-body pre { overflow-x: auto; padding: 14px 16px; background: var(--soft); font-size: 14px; line-height: 1.55; }
 .note-body mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
+.note-body .files { list-style: none; padding: 0; }
+.files li { display: flex; justify-content: space-between; gap: 24px; margin: 0; padding: 12px 0; border-top: 1px solid var(--line); }
+.files span { color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+.highlight .c1 { color: #5f6b62; }
+.highlight .s1, .highlight .s2 { color: #96521a; }
+.highlight .k, .highlight .kc { color: var(--link); }
 .note .toc { grid-column: 2; grid-row: 1 / span 4; position: sticky; top: 24px; font-size: 13.5px; }
 .toc a { display: block; padding: 4px 0; color: var(--muted); }
 .note-nav { display: flex; justify-content: space-between; gap: 24px; border-top: 1px solid var(--line); margin-top: 48px; padding-top: 18px; }
