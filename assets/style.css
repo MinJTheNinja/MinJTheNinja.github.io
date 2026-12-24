@@ -74,6 +74,7 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
 .subject { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 0 56px; padding: 20px 0 32px; border-top: 1px solid var(--ink); }
 .subject h2 { font-size: 20px; text-transform: none; margin: 8px 0; }
 .subject h2 a { color: var(--ink); }
+.subject-about p { margin: 10px 0 14px; color: var(--muted); font-size: 16px; }
 .subject-note { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 10px 0; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 16px; }
 .subject-note:last-child { border-bottom: 0; }
 .subject-note time { color: var(--muted); font-size: 14px; white-space: nowrap; }
