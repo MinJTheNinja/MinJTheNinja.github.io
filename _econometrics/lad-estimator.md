@@ -10,7 +10,7 @@ lang: ko
 OLS 추정량이 잔차의 제곱을 최소화하는 추정량이라면 LAD 추정량(Least Absolute Deviation Estimator)은 잔차의 절댓값을 최소화하는 추정량이다.
 
 $$
-\min_{b_0 \dots b_k} \left|\hat{u}_i\right| = \min \left|y - b_0 - b_1 x_{i1} - \dots - b_k x_{ik}\right|
+\min_{b_0 \dots b_k} \sum_{i=1}^n \left|\hat{u}_i\right| = \min_{b_0 \dots b_k} \sum_{i=1}^n \left|y_i - b_0 - b_1 x_{i1} - \dots - b_k x_{ik}\right|
 $$
 
 OLS와 LAD는 표본을 가장 잘 설명하는 표본회귀식을 만들고자 한다는 데 공통점이 있고 그 구체적인 수단만 다르다.
@@ -35,4 +35,4 @@ $$
 
 소표본에서도 유효한 LAD 추정량의 검정통계량은 존재하지 않는다.
 
-리커트 척도와 같이 극단적인 표본 관측이 가능한 경우 OLS보다 강건한 추정량인 LAD 추정량을 사용하는 것이 추천된다.
+소득과 같이 극단적인 표본 관측이 가능한 경우 OLS보다 강건한 추정량인 LAD 추정량을 사용하는 것이 추천된다.

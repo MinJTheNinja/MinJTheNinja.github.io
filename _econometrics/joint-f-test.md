@@ -37,7 +37,9 @@ $$
 - $$SSR_{ur}$$: 원래 모형(unrestricted model)의 잔차제곱합
 - $$q$$: and 조건으로 결합된 제약의 개수
 
-$$SSR_r > SSR_{ur}$$이 항상 성립한다. 변수가 추가되면($$SSR_{ur}$$) 잔차제곱합은 줄어들 수밖에 없기 때문. 변수가 추가되면 그만큼 unaccounted variation이 감소함.
+참고: 여기서 SSR은 잔차제곱합(sum of squared residuals)이다. [적합도 글](/notes/econometrics/goodness-of-fit/)에서 회귀함수로 설명되는 변동을 뜻했던 SSR과는 다르고, 그 글의 RSS에 해당한다.
+
+$$SSR_r \ge SSR_{ur}$$이 항상 성립한다. 변수가 추가되면($$SSR_{ur}$$) 잔차제곱합은 줄거나 그대로이고, 늘어날 수는 없기 때문. 변수가 추가되면 보통 그만큼 unaccounted variation이 감소함.
 
 ## 해석
 
