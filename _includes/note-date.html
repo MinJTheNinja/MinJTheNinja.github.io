@@ -1,0 +1,1 @@
+{% comment %}date를 쓰지 않은 글은 Jekyll이 빌드 시각을 넣으므로, 그 경우 날짜를 표시하지 않음{% endcomment %}{% assign d = include.p.date | date: "%s" %}{% assign now = site.time | date: "%s" %}{% if include.p.date and d != now %}{{ include.sep }}<time datetime="{{ include.p.date | date: '%Y-%m-%d' }}">{{ include.p.date | date: "%-d %B %Y" }}</time>{% endif %}

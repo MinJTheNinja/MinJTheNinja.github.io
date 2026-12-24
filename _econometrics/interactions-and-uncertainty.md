@@ -1,7 +1,7 @@
 ---
 title: "Interactions and uncertainty"
 date: 2026-11-03
-topic: regression
+topic: specification
 summary: "What an interaction term estimates, and what a nonsignificant one does not show."
 ---
 

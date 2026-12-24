@@ -8,20 +8,14 @@ section: /notes/
 <div class="notes-index">
   <nav class="topics" aria-label="Topics">
     <a href="#topic-" aria-current="true">All <span>{{ posts.size }}</span></a>
-    {% for t in site.data.econometrics_topics %}{% assign n = posts | where: "topic", t.id | size %}{% if n > 0 %}<a href="#topic-{{ t.id }}">{{ t.name }} <span>{{ n }}</span></a>
+    {% for t in site.data.econometrics_topics %}{% assign n = posts | where: "topic", t.id | size %}{% if n > 0 %}<a href="#topic-{{ t.id }}">{{ t.name | escape }} <span>{{ n }}</span></a>
     {% endif %}{% endfor %}
   </nav>
   <div>
     <h1>Econometrics</h1>
-    {% for p in posts %}{% assign t = site.data.econometrics_topics | where: "id", p.topic | first %}
-    <article class="entry" id="{{ p.slug }}" data-topic="{{ p.topic }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>
-      <div>
-        <h2><a href="{{ p.url }}">{{ p.title | escape }}</a></h2>
-        {% if p.summary %}<p>{{ p.summary | escape }}</p>{% endif %}
-        <p class="meta">{{ t.name | default: p.topic }} · <time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%-d %B %Y" }}</time></p>
-      </div>
-      {% if p.image %}<img src="{{ p.image }}" alt="" loading="lazy">{% endif %}
-    </article>
-    {% endfor %}
+    {% assign groups = posts | where_exp: "p", "p.series != nil" | group_by: "series" %}
+    {% for g in groups %}{% assign parts = g.items | sort: "part" %}{% for p in parts %}{% include note-entry.html p=p %}{% endfor %}{% endfor %}
+    {% assign singles = posts | where_exp: "p", "p.series == nil" %}
+    {% for p in singles %}{% include note-entry.html p=p %}{% endfor %}
   </div>
 </div>

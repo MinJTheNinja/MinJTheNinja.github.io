@@ -72,6 +72,7 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
 .entry h2 { font-size: 20px; text-transform: none; margin: 0 0 6px; }
 .entry h2 a { color: var(--ink); }
 .entry p { margin: 0 0 6px; }
+.entry .label { margin-bottom: 2px; }
 .entry img { width: 168px; height: 112px; object-fit: cover; flex: none; }
 
 /* Econometrics 글 한 편: 본문 + 오른쪽 목차 */

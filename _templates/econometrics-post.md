@@ -1,9 +1,11 @@
 ---
 title: "글 제목"
 date: 2026-12-24
-topic: regression        # _data/econometrics_topics.yml 의 id 중 하나
+topic: ols               # _data/econometrics_topics.yml 의 id 중 하나
 summary: "목록에 보이는 한 줄 요약"
 lang: ko                 # 영어 글이면 이 줄 삭제
+# series: "다중회귀분석"     시리즈 글이면 이름과 순서를 씀 (선택)
+# part: 9
 # image: /assets/econometrics/파일이름.png     목록에 보이는 대표 사진 (선택)
 # source: https://blog.naver.com/laluzz/글번호   원문 링크 (선택)
 ---

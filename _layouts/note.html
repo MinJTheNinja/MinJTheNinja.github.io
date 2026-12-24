@@ -2,20 +2,20 @@
 layout: default
 ---
 {% assign t = site.data.econometrics_topics | where: "id", page.topic | first %}
-{% assign posts = site.econometrics | where: "topic", page.topic | sort: "date" %}
+{% if page.series %}{% assign posts = site.econometrics | where: "series", page.series | sort: "part" %}{% assign set = page.series %}{% else %}{% assign posts = site.econometrics | where: "topic", page.topic | where_exp: "p", "p.series == nil" | sort: "date" %}{% assign set = t.name %}{% endif %}
 {% assign older = nil %}{% assign newer = nil %}{% assign found = false %}
 {% for p in posts %}{% if p.url == page.url %}{% assign found = true %}{% elsif found == false %}{% assign older = p %}{% elsif newer == nil %}{% assign newer = p %}{% endif %}{% endfor %}
 <article class="note">
   <header>
-    <p class="label"><a href="/notes/econometrics/#topic-{{ page.topic }}">{{ t.name | default: page.topic }}</a></p>
+    <p class="label"><a href="/notes/econometrics/#topic-{{ page.topic }}">{{ t.name | default: page.topic | escape }}</a>{% if page.series %} · {{ page.series | escape }} {{ page.part }}{% endif %}</p>
     <h1>{{ page.title | escape }}</h1>
-    <p class="meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d %B %Y" }}</time>{% if page.source %} · <a href="{{ page.source }}">Original post</a>{% endif %}</p>
+    <p class="meta">{% include note-date.html p=page %}{% if page.source %} · <a href="{{ page.source }}">Original post</a>{% endif %}</p>
   </header>
   <nav class="toc" aria-label="On this page" hidden></nav>
   <div class="note-body">{{ content }}</div>
   <nav class="note-nav" aria-label="More notes">
-    {% if older %}<a href="{{ older.url }}"><span>Previous in {{ t.name }}</span>{{ older.title | escape }}</a>{% endif %}
-    {% if newer %}<a class="newer" href="{{ newer.url }}"><span>Next in {{ t.name }}</span>{{ newer.title | escape }}</a>{% endif %}
+    {% if older %}<a href="{{ older.url }}"><span>Previous in {{ set | escape }}</span>{{ older.title | escape }}</a>{% endif %}
+    {% if newer %}<a class="newer" href="{{ newer.url }}"><span>Next in {{ set | escape }}</span>{{ newer.title | escape }}</a>{% endif %}
     {% unless older or newer %}<a href="/notes/econometrics/">All econometrics notes</a>{% endunless %}
   </nav>
 </article>

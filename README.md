@@ -45,7 +45,7 @@ GitHub에서 파일 열기 → 오른쪽 위 연필(✏️) 아이콘 → 수정
 2. `_econometrics` 폴더 → **Add file → Create new file** → 파일 이름은 영어로 (`omitted-variable-bias.md` → 주소가 `/notes/econometrics/omitted-variable-bias/`)
 3. 붙여넣고 제목, 날짜, 주제, 요약, 본문을 채운 뒤 **Commit changes**
 
-목록, 주제별 글 수, 목차, 이전/다음 글은 자동으로 만들어짐. 날짜가 미래면 그날이 지나고 다시 빌드될 때까지 보이지 않음.
+목록, 주제별 글 수, 목차, 이전/다음 글은 자동으로 만들어짐. `series`와 `part`를 쓰면 시리즈 순서대로 묶이고, `date`를 빼면 날짜가 표시되지 않음. 날짜가 미래면 그날이 지나고 다시 빌드될 때까지 보이지 않음.
 
 ### 새 페이지 만들기
 
