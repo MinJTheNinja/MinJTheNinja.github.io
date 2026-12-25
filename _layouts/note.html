@@ -2,10 +2,10 @@
 layout: default
 ---
 {% assign subject = page.collection %}{% assign t = site.data.topics[subject] | where: "id", page.topic | first %}
-{% if page.series %}{% assign posts = site[subject] | where: "series", page.series | sort: "part" %}{% assign set = page.series %}{% else %}{% assign posts = site[subject] | where: "topic", page.topic | where_exp: "p", "p.series == nil" | sort: "part" | sort: "date" %}{% assign set = t.name %}{% endif %}
+{% assign all = site[subject] %}{% include notes-by-date.html posts=all %}
+{% if page.series %}{% assign posts = site[subject] | where: "series", page.series | sort: "part" %}{% assign set = page.series %}{% else %}{% assign posts = ordered | where: "topic", page.topic | where_exp: "p", "p.series == nil" %}{% assign set = t.name %}{% endif %}
 {% assign older = nil %}{% assign newer = nil %}{% assign found = false %}
 {% for p in posts %}{% if p.url == page.url %}{% assign found = true %}{% elsif found == false %}{% assign older = p %}{% elsif newer == nil %}{% assign newer = p %}{% endif %}{% endfor %}
-{% assign all = site[subject] %}{% include notes-by-date.html posts=all %}
 <article class="note">
   <header>
     <p class="label">{% if page.topic %}<a href="/notes/{{ subject }}/#topic-{{ page.topic }}">{{ t.name | default: page.topic | escape }}</a>{% endif %}{% if page.series %}{% if page.topic %} · {% endif %}{{ page.series | escape }}{% endif %}</p>
