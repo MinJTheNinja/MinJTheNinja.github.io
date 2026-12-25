@@ -6,6 +6,7 @@ part: 5
 topic: diagnostics
 summary: "회귀모형이 표본을 얼마나 잘 설명하는지 보는 세 가지 척도: RMSE, R², Adjusted R²."
 lang: ko
+exported: true
 ---
 
 적절한 회귀모형을 결정하는 것만큼 중요한 것이 우리가 그은 회귀모형이 표본을 얼마나 잘 설명하는지 알아보는 일이다. 이를 위해 우리는 적합도(Goodness of Fit)를 사용한다.

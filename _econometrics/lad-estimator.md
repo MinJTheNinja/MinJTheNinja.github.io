@@ -6,6 +6,7 @@ part: 10
 topic: ols
 summary: "잔차의 절댓값을 최소화하는 LAD 추정량과 OLS의 차이, 그리고 강건성."
 lang: ko
+exported: true
 ---
 
 OLS 추정량이 잔차의 제곱을 최소화하는 추정량이라면 LAD 추정량(Least Absolute Deviation Estimator)은 잔차의 절댓값을 최소화하는 추정량이다.

@@ -6,6 +6,7 @@ part: 6
 topic: specification
 summary: "집단 간 평균 차이, 질적 변수, 상호작용항을 더미변수로 표현하는 방법."
 lang: ko
+exported: true
 ---
 
 더미변수(Dummy Variable)의 또 다른 이름은 이진 변수(Binary Variable)이다. 이 변수는 0과 1값만을 가진다. 가령 남자면 1 여자면 0을 부여하는 변수가 더미변수이다.

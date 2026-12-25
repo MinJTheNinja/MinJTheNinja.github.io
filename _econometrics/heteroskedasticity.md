@@ -6,6 +6,7 @@ part: 1
 topic: diagnostics
 summary: "동분산 가정이 깨지면 생기는 문제와 Breusch-Pagan, White 검정."
 lang: ko
+exported: true
 ---
 
 지금까지 우리는 [OLS 추정량이 BLUE일 조건](/notes/econometrics/gauss-markov/)을 살펴봤다. 만약 각 조건이 깨진다면 어떻게 될까? 고전적 가정의 붕괴 섹션에서는 이에 대해 알아본다.

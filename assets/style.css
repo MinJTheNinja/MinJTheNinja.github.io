@@ -91,6 +91,10 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
 .entry { display: flex; gap: 24px; align-items: baseline; padding: 16px 0; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
 .entry h2 { flex: 1; font-size: 20px; text-transform: none; margin: 0; }
 .entry h2 a { color: var(--ink); }
+.entry h2 a, .subject-title { position: relative; display: block; padding-left: 2em; }
+.entry .no, .subject-title .no { position: absolute; left: 0; }
+.no { color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+.exported { color: var(--muted); }
 .entry time { color: var(--muted); font-size: 14px; white-space: nowrap; }
 .entry img { width: 168px; height: 112px; object-fit: cover; flex: none; }
 
@@ -116,7 +120,7 @@ th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--lin
 .toc a { display: block; padding: 4px 0; color: var(--muted); }
 .note-nav { display: flex; justify-content: space-between; gap: 24px; border-top: 1px solid var(--line); margin-top: 48px; padding-top: 18px; }
 .note-nav a.newer { text-align: right; margin-left: auto; }
-.note-nav span { display: block; color: var(--muted); font-size: 13px; }
+.note-nav a > span:first-child { display: block; color: var(--muted); font-size: 13px; }
 :lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
 
 .site-footer { max-width: var(--width); margin: 40px auto 0; padding: 20px 32px 32px; color: var(--muted); font-size: 12px; text-align: center; }

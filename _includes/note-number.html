@@ -1,0 +1,1 @@
+{% comment %}과목 안에서 include.p가 몇 번째 글인지 표시. 먼저 notes-by-date.html로 ordered를 만들어 두어야 함{% endcomment %}{% for q in ordered %}{% if q.url == include.p.url %}<span class="no">{{ forloop.index }}.</span> {% break %}{% endif %}{% endfor %}

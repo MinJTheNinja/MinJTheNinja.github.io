@@ -6,6 +6,7 @@ part: 2
 topic: diagnostics
 summary: "로그 변환, White 표준오차, GLS까지 이분산을 다루는 세 가지 방법."
 lang: ko
+exported: true
 ---
 
 [이분산](/notes/econometrics/heteroskedasticity/)의 해결책에는 크게 3가지가 있다. 일반적으로 이분산 문제를 다룰 때 1번과 2번을 함께 사용한다.
