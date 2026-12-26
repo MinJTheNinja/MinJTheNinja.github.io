@@ -13,7 +13,6 @@ GitHub에서 파일 열기 → 오른쪽 위 연필(✏️) 아이콘 → 수정
 | Notes 첫 화면 | `pages/notes.html` (과목별 최신 글을 자동으로 표시) |
 | 과목별 글 | `_micro/`, `_macro/`, `_econometrics/`, `_r/` 폴더 (파일 하나 = 글 하나) |
 | 과목별 주제 목록 | `_data/topics.yml` |
-| 시리즈 순서 | `_data/series.yml` |
 | Notes 하위 메뉴 | `_data/notes.yml` |
 | AI exposure 글 | `pages/ai-exposure.md` |
 | 상단 메뉴 | `_data/nav.yml` |
@@ -45,7 +44,11 @@ GitHub에서 파일 열기 → 오른쪽 위 연필(✏️) 아이콘 → 수정
 2. 과목 폴더(`_micro`, `_macro`, `_econometrics`) → **Add file → Create new file** → 파일 이름은 영어로 (`omitted-variable-bias.md` → 주소가 `/notes/econometrics/omitted-variable-bias/`)
 3. 붙여넣고 제목, 날짜, 주제, 요약, 본문을 채운 뒤 **Commit changes**
 
-목록, 주제별 글 수, 목차, 이전/다음 글은 자동으로 만들어짐. `series`와 `part`를 쓰면 시리즈 순서대로 묶이고, `date`를 빼면 날짜가 표시되지 않음. 날짜가 미래면 그날이 지나고 다시 빌드될 때까지 보이지 않음.
+목록, 주제별 글 수, 목차, 이전/다음 글은 자동으로 만들어짐. 글 번호도 자동으로 붙음: 과목마다 오래된 글이 1번이고, 같은 날짜면 `part` 순서, 날짜 없는 글은 맨 앞. `series`가 같은 글끼리 이전/다음 글로 이어지고, `date`를 빼면 날짜가 표시되지 않음. 날짜가 미래면 그날이 지나고 다시 빌드될 때까지 보이지 않음. 한글 블로그에서 옮긴 글에는 `exported: true`를 쓰면 안내문이 나옴.
+
+### 과목 전체를 비공개로 하기
+
+`_config.yml`의 그 과목 줄에 `published: false`를 넣으면 글이 사이트에서 빠지고, 지우면 다시 공개됨. 이 저장소는 공개라서 GitHub의 원본 파일은 그대로 보임.
 
 ### R 분석 올리기
 

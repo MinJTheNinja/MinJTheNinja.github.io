@@ -10,11 +10,9 @@ layout: default
   </nav>
   <div>
     <h1>{{ page.title | escape }}</h1>
-    {% if posts.size == 0 %}<p class="empty">No analyses yet.</p>{% endif %}
-    {% for name in site.data.series %}{% assign parts = posts | where: "series", name | sort: "part" %}{% for p in parts %}{% include note-entry.html p=p %}{% endfor %}{% endfor %}
-    {% assign groups = posts | where_exp: "p", "p.series != nil" | group_by: "series" | sort: "name" %}
-    {% for g in groups %}{% unless site.data.series contains g.name %}{% assign parts = g.items | sort: "part" %}{% for p in parts %}{% include note-entry.html p=p %}{% endfor %}{% endunless %}{% endfor %}
-    {% assign singles = posts | where_exp: "p", "p.series == nil" %}{% include notes-by-date.html posts=singles %}
-    {% for p in sorted %}{% include note-entry.html p=p %}{% endfor %}
+    {% if posts.size == 0 %}{% assign tab = site.data.notes | where: "url", page.url | first %}<p class="empty">{{ tab.empty | default: "No analyses yet." }}</p>{% endif %}
+    {% assign exported = posts | where: "exported", true %}{% if exported.size > 0 %}<p class="exported">The notes in Korean are ones I originally wrote on my Korean blog and exported here.</p>{% endif %}
+    {% include notes-by-date.html posts=posts %}
+    {% for p in ordered %}{% include note-entry.html p=p %}{% endfor %}
   </div>
 </div>

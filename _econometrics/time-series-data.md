@@ -6,6 +6,7 @@ part: 3
 topic: time-series
 summary: "시계열 자료의 특이성, 정태·FDL·ADL 모형, 그리고 OLS가 BLUE가 되기 위한 강한 외생성."
 lang: ko
+exported: true
 ---
 
 ## 시계열이란?

@@ -6,6 +6,7 @@ part: 1
 topic: ols
 summary: "다중회귀모형이 필요한 이유와 OLS가 BLUE가 되는 여섯 가지 조건."
 lang: ko
+exported: true
 ---
 
 단순회귀분석으로는 명확한 인과관계(causality)를 구현할 수 없다.

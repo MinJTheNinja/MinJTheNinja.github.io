@@ -6,6 +6,7 @@ part: 9
 topic: ols
 summary: "여러 계수가 동시에 0인지 검정하는 방법과 F통계량의 의미."
 lang: ko
+exported: true
 ---
 
 F 결합 검정이란 검정통계량으로 F통계량을 사용한다는 것이다.

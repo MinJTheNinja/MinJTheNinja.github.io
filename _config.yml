@@ -18,11 +18,12 @@ collections:
   r:
     output: true
     permalink: /notes/r/:name/
+# published: false = 비공개. 그 과목의 글이 사이트에 나오지 않음. 다시 공개하려면 published: false를 지우기
 defaults:
   - scope: { path: "", type: micro }
-    values: { layout: note, section: /notes/ }
+    values: { layout: note, section: /notes/, published: false }
   - scope: { path: "", type: macro }
-    values: { layout: note, section: /notes/ }
+    values: { layout: note, section: /notes/, published: false }
   - scope: { path: "", type: econometrics }
     values: { layout: note, section: /notes/ }
   - scope: { path: "", type: r }

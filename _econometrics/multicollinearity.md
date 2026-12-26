@@ -6,6 +6,7 @@ part: 7
 topic: diagnostics
 summary: "다중공선성의 정의와 문제점, VIF를 통한 탐지, 그리고 해결책."
 lang: ko
+exported: true
 ---
 
 ## 정의와 원인

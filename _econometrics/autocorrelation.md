@@ -6,6 +6,7 @@ part: 4
 topic: time-series
 summary: "오차가 시간에 따라 연관될 때의 문제와 탐지(DW, Breusch-Godfrey), 해결책(HAC, Cochrane-Orcutt)."
 lang: ko
+exported: true
 ---
 
 ## 정의와 원인

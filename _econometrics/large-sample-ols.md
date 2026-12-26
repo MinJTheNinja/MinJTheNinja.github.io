@@ -6,6 +6,7 @@ part: 2
 topic: ols
 summary: "OLS 추정량은 대표본에서도 좋은 추정량일까? 일치성, 점근적 정규성, 점근적 효율성."
 lang: ko
+exported: true
 ---
 
 [지난 포스트(다중회귀분석 1)](/notes/econometrics/gauss-markov/)의 결론은 'Gauss-Markov 조건이 충족된다면 소표본에서 Best Linear Unbiased Estimator(BLUE)는 OLS다'였다. 추정량의 불편성(조건 1~4)과 효율성(조건 5, 6)은 소표본 반복추출과 관련된 개념이다.
