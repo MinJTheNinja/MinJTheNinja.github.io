@@ -12,7 +12,7 @@ permalink: /notes/
   {% if s.about %}<div class="subject-about">{{ s.about | markdownify }}</div>{% endif %}
   <div class="subject-list">
     {% for p in sorted limit: 3 %}<a class="subject-note" href="{{ p.url }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}><span class="subject-title">{% include note-number.html p=p %}{{ p.title | escape }}</span>{% include note-date.html p=p %}</a>
-    {% else %}<p class="subject-empty">No analyses yet.</p>
+    {% else %}<p class="subject-empty">{{ s.empty | default: "No analyses yet." }}</p>
     {% endfor %}{% if posts.size > 3 %}<a class="subject-all" href="{{ s.url }}">All {{ posts.size }} notes</a>{% endif %}
   </div>
 </section>

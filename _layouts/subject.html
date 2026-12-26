@@ -10,7 +10,7 @@ layout: default
   </nav>
   <div>
     <h1>{{ page.title | escape }}</h1>
-    {% if posts.size == 0 %}<p class="empty">No analyses yet.</p>{% endif %}
+    {% if posts.size == 0 %}{% assign tab = site.data.notes | where: "url", page.url | first %}<p class="empty">{{ tab.empty | default: "No analyses yet." }}</p>{% endif %}
     {% assign exported = posts | where: "exported", true %}{% if exported.size > 0 %}<p class="exported">The notes in Korean are ones I originally wrote on my Korean blog and exported here.</p>{% endif %}
     {% include notes-by-date.html posts=posts %}
     {% for p in ordered %}{% include note-entry.html p=p %}{% endfor %}

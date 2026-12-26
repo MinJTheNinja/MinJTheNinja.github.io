@@ -1,12 +1,15 @@
 # Notes 아래 하위 메뉴. 순서를 바꾸면 메뉴와 Notes 첫 화면의 순서가 함께 바뀜.
 # about: Notes 첫 화면에서 과목 이름 옆에 나오는 소개 문장 (선택).
+# empty: 보이는 글이 없을 때 나오는 문장 (선택).
 - name: Overview
   url: /notes/
 - name: Micro
   url: /notes/micro/
+  empty: "These notes are private."
   about: "These are the study notes I've written after reading *Intermediate Microeconomics* by Hal Varian."
 - name: Macro
   url: /notes/macro/
+  empty: "These notes are private."
   about: "These are the study notes I've written after reading *Macroeconomics* by Olivier Blanchard."
 - name: Econometrics
   url: /notes/econometrics/
